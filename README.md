@@ -1,5 +1,7 @@
 # The 90th Minute: Motor Learning in Soccer
 
+*This was built during the term as a course project and uploaded to GitHub at the end of the term, so the history here starts with a single upload.*
+
 An interactive web page that teaches motor-learning theory through soccer coaching. You're the coach. Your striker has a problem in the last minute of a match. You make four practice-design decisions, then watch an animated pitch play out what your choices would build.
 
 **▶ Try it here: https://atfanahmed.github.io/the-90th-minute/**
